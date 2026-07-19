@@ -577,6 +577,243 @@
   max-width: 52ch;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── Water calculator app ── */
+.section-water-app {
+  border-bottom: 1px solid var(--border);
+}
+
+.water-app-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.water-tool {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  padding: 2rem;
+  min-height: 100%;
+}
+
+.water-tool h3 {
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  color: var(--text-bright);
+  margin: 0 0 0.75rem;
+}
+
+.water-tool-intro {
+  margin: 0 0 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.water-search {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.water-search input {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--sans);
+  font-size: 1rem;
+  color: var(--text-bright);
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
+  padding: 0.85rem 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.water-search input::placeholder {
+  color: var(--text-muted);
+}
+
+.water-search input:focus {
+  border-color: var(--accent-water);
+}
+
+.water-search .btn {
+  flex-shrink: 0;
+  border: none;
+  cursor: pointer;
+}
+
+.water-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.chip {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.chip:hover {
+  color: var(--text-bright);
+  border-color: var(--accent-water);
+}
+
+.water-result {
+  border-top: 1px solid var(--border);
+  padding-top: 1.5rem;
+}
+
+.water-result-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-water);
+  margin: 0 0 0.5rem;
+}
+
+.water-result-value {
+  font-family: var(--serif);
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  font-weight: 600;
+  color: var(--text-bright);
+  margin: 0;
+  line-height: 1;
+}
+
+.water-result-value span {
+  color: var(--accent-water);
+}
+
+.water-result-unit {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.water-result-note {
+  margin: 1rem 0 0;
+  color: var(--text);
+}
+
+.water-result-empty {
+  color: var(--text-muted);
+}
+
+.water-result-empty p {
+  margin: 0;
+}
+
+.price-bars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.price-bar-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  margin-bottom: 0.35rem;
+}
+
+.price-group-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-water);
+  margin: 1.75rem 0 1rem;
+}
+
+.price-group-label:first-of-type {
+  margin-top: 0.25rem;
+}
+
+.price-bar-meta strong {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-bright);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.price-bar-meta strong em {
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.price-bar-meta span {
+  font-size: 0.8rem;
+  color: var(--accent-gold);
+  white-space: nowrap;
+}
+
+.price-bar-track {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+
+.price-bar-fill {
+  height: 100%;
+  background: var(--accent-water);
+  transition: width 0.4s ease;
+}
+
+.price-bar-bottled .price-bar-fill {
+  background: #5a9fb8;
+}
+
+.price-bar-luxury .price-bar-fill {
+  background: var(--accent-gold);
+}
+
+.price-bar-detail {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.water-disclaimer {
+  margin: 2rem 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  max-width: 70ch;
+}
+
 /* ── Audiobook / Exit echo ── */
 .section-audiobook {
   border-bottom: 1px solid var(--border);
@@ -1167,7 +1404,8 @@
   .dual-cols,
   .map-layout,
   .surface-depth-head,
-  .surface-depth-row {
+  .surface-depth-row,
+  .water-app-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1226,5 +1464,13 @@
   .water-prices,
   .share-grid {
     grid-template-columns: 1fr;
+  }
+
+  .water-search {
+    flex-direction: column;
+  }
+
+  .water-search .btn {
+    width: 100%;
   }
 }

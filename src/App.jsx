@@ -10,6 +10,7 @@ import {
   WATER_PRICES,
   WHY_WATER,
 } from './data/campaign'
+import WaterApp from './WaterApp'
 
 const BUY_LINKS = [
   {
@@ -46,12 +47,12 @@ const REVIEWS = [
 ]
 
 const NAV_LINKS = [
+  { href: '#vattenkalkyl', label: 'Vattenkalkyl' },
   { href: '#ljudbok', label: 'Ljudbok' },
   { href: '#under-ytan', label: 'Under ytan' },
   { href: '#karaktarer', label: 'Karaktärer' },
   { href: '#platser', label: 'Platser' },
   { href: '#dela', label: 'Dela' },
-  { href: '#forfattare', label: 'Författare' },
 ]
 
 function ShareQuoteCard({ quote }) {
@@ -180,6 +181,8 @@ function App() {
           — någonstans mellan Stockholm, rivieran och Dubai.
         </p>
       </div>
+
+      <WaterApp />
 
       <section className="section section-audiobook" id="ljudbok">
         <p className="section-label">Ljudbok</p>
