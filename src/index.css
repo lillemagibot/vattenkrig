@@ -1,0 +1,51 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-deep: #06080c;
+  --bg-surface: #0d1118;
+  --bg-elevated: #141a24;
+  --text: #b8c0cc;
+  --text-muted: #6b7585;
+  --text-bright: #eef2f7;
+  --accent-water: #3d8fad;
+  --accent-water-glow: rgba(61, 143, 173, 0.35);
+  --accent-gold: #c4a35a;
+  --accent-gold-dim: rgba(196, 163, 90, 0.15);
+  --border: rgba(255, 255, 255, 0.08);
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Outfit', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font: 400 17px/1.7 var(--sans);
+  color: var(--text);
+  background: var(--bg-deep);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--accent-water);
+  color: var(--text-bright);
+}

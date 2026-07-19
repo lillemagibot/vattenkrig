@@ -1,0 +1,47 @@
+# Reels / Stories-scripts — Vattenkrig
+# Spår 1: Exit-ekot · Spår 2: Under ytan
+# Längd: 30–60 sek · CTA: Köp / Lyssna
+
+## 1. Exit-eko — Samma röst
+HOOK (text on screen): Samma röst. Ny mörker.
+VO/text: Simon J Berger. Du känner honom från Exit.
+VO/text: Nu läser han Vattenkrig — David Lillemägis thrillerdebut.
+VISUAL: Omslag + mörk Stureplan/Dubai-estetik
+CTA: Lyssna där du har ditt ljudbokskonto.
+
+## 2. Exit-eko — Om du gillade Exit
+HOOK: Om du gillade Exit…
+VO: …men vill ha något mörkare.
+VO: Exit möter en svensk American Psycho.
+VO: Stockholm. Rivieran. Dubai.
+CTA: Vattenkrig — ute nu. Ljudbok av Simon J Berger.
+
+## 3. Exit-eko — Engman-citat
+HOOK: Årets mörkaste debut.
+CITAT: "Årets mörkaste och mest spännande debut" — Pascal Engman
+VO: Thriller. Satir. Girighet.
+CTA: Läs Vattenkrig av David Lillemägi.
+
+## 4. Under ytan — Vad kostar en liter?
+HOOK: Vad kostar en liter vatten?
+VISUAL: Stockholm kran ~0,004 kr → Dubai lyxhotell 40–80 kr → Eds värld: Allt
+VO: I Vattenkrig är vatten inte bara vatten. Det är råvaran.
+CTA: Det som döljs under ytan är värre än vi vågar tro.
+
+## 5. Under ytan — Yta vs djup
+HOOK: Det du ser / Det som döljs
+KARUSELL:
+- Champagne på däck → En råvara värderad högre än liv
+- Skyskrapa över Stockholm → Pengar som flyttas utan att synas
+- Nattklubb på Stureplan → Ett dubbelliv där svaghet äcklar
+CTA: Vattenkrig — under ytan.
+
+## 6. Under ytan — Julie vs Ed
+HOOK: Vilken karaktär är du egentligen rädd för?
+SPLIT SCREEN:
+Julie: Hon räknar nästa nivå — och utgången.
+Ed: Han firar. Inuti: äckel inför svaghet.
+CTA: Två vägar in i samma mörker. Vattenkrig.
+
+## Hashtags
+#Vattenkrig #thriller #ljudbok #Exit #Underytan #boktips #svenskthriller

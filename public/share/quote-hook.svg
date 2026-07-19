@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" fill="none">
+  <rect width="1080" height="1350" fill="#06080c"/>
+  <rect x="48" y="48" width="984" height="1254" stroke="rgba(61,143,173,0.35)" stroke-width="2"/>
+  <text x="540" y="160" text-anchor="middle" fill="#3d8fad" font-family="Georgia, serif" font-size="28" letter-spacing="8">UNDER YTAN</text>
+  <text x="120" y="460" fill="#eef2f7" font-family="Georgia, serif" font-size="46" font-style="italic">
+    <tspan x="120" dy="0">Där sex är pengar</tspan>
+    <tspan x="120" dy="64">och pengar är makt.</tspan>
+  </text>
+  <text x="120" y="660" fill="#b8c0cc" font-family="Georgia, serif" font-size="40">
+    <tspan x="120" dy="0">Det som döljs under</tspan>
+    <tspan x="120" dy="58">ytan är värre än vi</tspan>
+    <tspan x="120" dy="58">vågar tro.</tspan>
+  </text>
+  <text x="120" y="1100" fill="#c4a35a" font-family="Helvetica, Arial, sans-serif" font-size="26" letter-spacing="4">VATTENKRIG</text>
+  <text x="120" y="1180" fill="#6b7585" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="3">DAVID LILLEMÄGI · VOLANTE</text>
+</svg>

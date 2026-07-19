@@ -1,0 +1,89 @@
+{
+  "title": "Vattenkrig — kampanjbrief",
+  "period": "Juli–september 2026",
+  "goal": "Hålla momentum efter utgivning, konvertera Exit-/finansnoir-intresserade till läsare och ljudbokskunder.",
+  "selectedTracks": [
+    {
+      "id": "exit-echo",
+      "name": "Exit-ekot",
+      "priority": 1,
+      "headline": "Samma röst. Ny mörker.",
+      "body": "Simon J Berger — känd från Exit — gör romandebut som ljudboksinläsare med Vattenkrig."
+    },
+    {
+      "id": "under-ytan",
+      "name": "Under ytan",
+      "priority": 2,
+      "headline": "Vad kostar en liter?",
+      "body": "Vatten som spekulativ råvara + yta vs djup + Julie/Ed dubbelporträtt."
+    }
+  ],
+  "messaging": {
+    "master": "En glittrande, kall värld där sex är pengar och pengar är makt. Exit möter en svensk American Psycho."
+  },
+  "talkingPoints": [
+    "Exit möter en svensk American Psycho — mellan Stockholm, rivieran och Dubai.",
+    "Ljudboken inläst av Simon J Berger (Exit).",
+    "Årets mörkaste debut enligt Pascal Engman.",
+    "En thriller om girighet — och vatten som spekulativ råvara.",
+    "David Lillemägi: från producent bakom kulisserna till thrillerdebutant."
+  ],
+  "channels": [
+    "Instagram/TikTok Reels — 30–60 sek Berger-klipp + Under ytan-karuseller",
+    "Storytel/BookBeat/Nextory — pitch till finansnoir-listor",
+    "Bokhandel — Om du gillade Exit-hylla",
+    "LinkedIn — Julie/Ed mot finansläsare",
+    "Podd — vattenbrist + girighet = thriller"
+  ],
+  "timeline": [
+    {
+      "week": "Vecka 1",
+      "items": [
+        "Sajt live med ljudbok, under ytan, citat, platser",
+        "Begär Berger-klipp från Volante",
+        "Förbered 6 Reels-scripts"
+      ]
+    },
+    {
+      "week": "Vecka 2–3",
+      "items": [
+        "Publicera ljudklipp + Exit-messaging",
+        "Rulla Vad kostar en liter? + Julie/Ed",
+        "Pitcha 3 poddar"
+      ]
+    },
+    {
+      "week": "Vecka 4–6",
+      "items": [
+        "Bokhandelskontakt",
+        "LinkedIn-serie",
+        "Utvärdera klick och lyssningar"
+      ]
+    },
+    {
+      "week": "September",
+      "items": [
+        "Höstpitch bokmässa/turné",
+        "Nyhetskrok vatten/torka vid behov"
+      ]
+    }
+  ],
+  "assets": {
+    "readyOnSite": [
+      "Delbara citatkort",
+      "Vad kostar en liter?-sektion",
+      "Julie/Ed dubbelporträtt",
+      "Platskarta med vignettes",
+      "Varför vatten?-essä",
+      "SVG-citatkort för nedladdning",
+      "Reels-scripts"
+    ],
+    "requestFromVolante": [
+      "Berger-ljudklipp 30–60 sek",
+      "Bekräftade ljudbokslänkar per plattform"
+    ]
+  },
+  "isbn": "9789179654955",
+  "publisher": "Volante",
+  "author": "David Lillemägi"
+}

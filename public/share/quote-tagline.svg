@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" fill="none">
+  <rect width="1080" height="1350" fill="#06080c"/>
+  <defs>
+    <radialGradient id="g" cx="50%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#3d8fad" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#06080c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#g)"/>
+  <rect x="48" y="48" width="984" height="1254" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+  <text x="540" y="160" text-anchor="middle" fill="#3d8fad" font-family="Georgia, serif" font-size="28" letter-spacing="8">VATTENKRIG</text>
+  <text x="120" y="480" fill="#eef2f7" font-family="Georgia, serif" font-size="48" font-weight="600">
+    <tspan x="120" dy="0">Exit möter en svensk</tspan>
+    <tspan x="120" dy="68">American Psycho</tspan>
+  </text>
+  <text x="120" y="680" fill="#b8c0cc" font-family="Georgia, serif" font-size="36" font-style="italic">
+    <tspan x="120" dy="0"> någonstans mellan</tspan>
+    <tspan x="120" dy="56">Stockholm, rivieran</tspan>
+    <tspan x="120" dy="56">och Dubai.</tspan>
+  </text>
+  <text x="120" y="1180" fill="#6b7585" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="3">DAVID LILLEMÄGI · VOLANTE</text>
+</svg>

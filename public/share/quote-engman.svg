@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" fill="none">
+  <rect width="1080" height="1350" fill="#06080c"/>
+  <rect x="48" y="48" width="984" height="1254" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+  <text x="540" y="160" text-anchor="middle" fill="#3d8fad" font-family="Georgia, serif" font-size="28" letter-spacing="8">VATTENKRIG</text>
+  <text x="120" y="420" fill="#eef2f7" font-family="Georgia, serif" font-size="52" font-style="italic">
+    <tspan x="120" dy="0">Årets mörkaste och</tspan>
+    <tspan x="120" dy="70">mest spännande debut,</tspan>
+    <tspan x="120" dy="70">gastkramande inblick</tspan>
+    <tspan x="120" dy="70">i en cynisk värld</tspan>
+    <tspan x="120" dy="70">fylld av pengar.</tspan>
+  </text>
+  <text x="120" y="900" fill="#c4a35a" font-family="Helvetica, Arial, sans-serif" font-size="28" letter-spacing="4">PASCAL ENGMAN</text>
+  <text x="120" y="1180" fill="#6b7585" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="3">DAVID LILLEMÄGI · VOLANTE</text>
+</svg>
