@@ -852,11 +852,25 @@
 
 .audiobook-platforms {
   display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+.audiobook-platform-primary {
+  align-self: stretch;
+  text-align: center;
+}
+
+.audiobook-platforms-secondary {
+  display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.75rem;
 }
 
 .audiobook-trailer {
+  position: relative;
   background: var(--bg-surface);
   border: 1px solid var(--border);
   padding: 2.5rem 2rem;
@@ -864,48 +878,19 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 0.5rem;
+  overflow: hidden;
 }
 
-.trailer-visual {
-  display: flex;
-  align-items: flex-end;
-  gap: 6px;
-  height: 48px;
-  margin-bottom: 1.25rem;
+.audiobook-trailer.is-playing {
+  border-color: rgba(61, 143, 173, 0.4);
+  box-shadow: 0 0 40px rgba(61, 143, 173, 0.12);
 }
 
-.trailer-wave {
-  width: 6px;
-  background: var(--accent-water);
-  border-radius: 2px;
-  animation: wave 1.2s ease-in-out infinite;
-}
-
-.trailer-wave:nth-child(1) {
-  height: 40%;
-  animation-delay: 0s;
-}
-
-.trailer-wave:nth-child(2) {
-  height: 80%;
-  animation-delay: 0.15s;
-}
-
-.trailer-wave:nth-child(3) {
-  height: 55%;
-  animation-delay: 0.3s;
-}
-
-@keyframes wave {
-  0%,
-  100% {
-    transform: scaleY(0.6);
-    opacity: 0.6;
-  }
-  50% {
-    transform: scaleY(1);
-    opacity: 1;
-  }
+.trailer-waveform {
+  display: block;
+  width: 100%;
+  height: 72px;
+  margin-bottom: 1rem;
 }
 
 .trailer-label {
@@ -926,8 +911,18 @@
 .trailer-note {
   font-size: 0.9rem;
   color: var(--text-muted);
-  margin: 0 0 1.5rem;
+  margin: 0 0 1.25rem;
   line-height: 1.6;
+}
+
+.trailer-toggle {
+  margin-bottom: 0.75rem;
+  cursor: pointer;
+}
+
+.audiobook-trailer .btn-primary {
+  align-self: stretch;
+  text-align: center;
 }
 
 /* ── Water prices / Under ytan ── */

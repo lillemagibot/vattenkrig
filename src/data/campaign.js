@@ -10,7 +10,7 @@ export const SELECTED_TRACKS = [
     name: 'Exit-ekot',
     priority: 1,
     oneLiner:
-      'Samma röst. Ny mörker. — Simon J Berger läser Vattenkrig.',
+      'Samma röst. Nytt mörker. — Simon J Berger läser Vattenkrig.',
   },
   {
     id: 'under-ytan',
@@ -31,12 +31,12 @@ export const CAMPAIGN = {
     master:
       'En glittrande, kall värld där sex är pengar och pengar är makt. Exit möter en svensk American Psycho.',
     exitEcho: {
-      headline: 'Samma röst. Ny mörker.',
-      body: 'Simon J Berger — känd från Exit — gör romandebut som ljudboksinläsare med Vattenkrig. Finanseliten, Stureplan, Dubai. Men det som döljs under ytan är värre än vi vågar tro.',
+      headline: 'Samma röst. Nytt mörker.',
+      body: 'Simon J Berger — känd från Exit — gör romandebut som ljudboksinläsare med Vattenkrig.',
       proofPoints: [
         'Inläst av Exit-skådespelaren Simon J Berger',
-        'Pascal Engman: årets mörkaste och mest spännande debut',
-        'Denise Rudberg: Lapidus och Engman bör se upp',
+        'Pascal Engman: Årets mörkaste och mest spännande debut',
+        'Denise Rudberg: Lapidus och Engman bör se upp, det är en ny king i stan.',
       ],
       hashtags: ['#Vattenkrig', '#Exit', '#ljudbok', '#thriller'],
     },
@@ -56,7 +56,7 @@ export const CAMPAIGN = {
     {
       track: 'exit-echo',
       name: 'Instagram / TikTok Reels',
-      format: '30–60 sek ljudklipp + text: "Samma röst. Ny mörker."',
+      format: '30–60 sek ljudklipp + text: "Samma röst. Nytt mörker."',
       cadence: '2×/vecka i 4 veckor',
     },
     {
@@ -260,6 +260,11 @@ export const SHARE_QUOTES = [
 ]
 
 export const AUDIOBOOK_LINKS = [
+  {
+    name: 'Spotify',
+    href: 'https://open.spotify.com/search/Vattenkrig%20Lillem%C3%A4gi',
+    primary: true,
+  },
   {
     name: 'Storytel',
     href: 'https://www.storytel.com/se/search?query=Vattenkrig%20Lillem%C3%A4gi',

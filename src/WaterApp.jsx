@@ -7,7 +7,18 @@ import {
   formatPriceSek,
 } from './data/waterApp'
 
-const SUGGESTIONS = ['Avokado', 'Hamburgare', 'Kaffe', 'Nötkött', 'Choklad', 'Mjölk']
+const SUGGESTIONS = [
+  'Avokado',
+  'Hamburgare',
+  'Kaffe',
+  'Nötkött',
+  'Choklad',
+  'Mjölk',
+  'Mandlar',
+  'Havremjölk',
+  'En skiva bröd',
+  'Kanelbulle',
+]
 
 function FoodWaterTool() {
   const [query, setQuery] = useState('')
@@ -30,11 +41,7 @@ function FoodWaterTool() {
 
   return (
     <div className="water-tool">
-      <h3>Vad äter du?</h3>
-      <p className="water-tool-intro">
-        Skriv in en vara — appen svarar med ungefär hur många liter vatten som
-        gått åt att producera den.
-      </p>
+      <h3>Hur mycket vatten äter du?</h3>
 
       <form className="water-search" onSubmit={handleSubmit}>
         <label className="visually-hidden" htmlFor="food-query">
@@ -113,13 +120,8 @@ function CountryPriceCompare() {
 
   return (
     <div className="water-tool">
-      <h3>Vad kostar en liter att dricka?</h3>
-      <p className="water-tool-intro">
-        Inte vad ledningen tar betalt — utan vad folk faktiskt betalar när de
-        dricker. I USA är kranen billig, men många köper flaska.
-      </p>
+      <h3>Kostnaden för vatten</h3>
 
-      <p className="price-group-label">När kranen är det man dricker</p>
       <ul className="price-bars">
         {COUNTRY_WATER_PRICES.filter((c) => c.type === 'tap').map((item) => (
           <li key={item.id} className={`price-bar price-bar-${item.type}`}>
@@ -180,7 +182,7 @@ export default function WaterApp() {
         Matens vattenavtryck är ungefärliga riktvärden. Landjämförelsen mäter
         vad det kostar att *dricka* en liter: kran där det är normalvalet, butik
         där flaskan är det. USA ~15 kr/L bygger på Numbeo (~2,29 USD / 1,5 L) och
-        att bara ca 25 % anger oöverfiltrerad kran som huvudkälla (Vivreau 2024).
+        att bara ca 25 % anger ofiltrerad kran som huvudkälla (Vivreau 2024).
         Priser varierar mellan städer och märken.
       </p>
     </section>

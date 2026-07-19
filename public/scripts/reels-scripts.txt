@@ -3,7 +3,7 @@
 # Längd: 30–60 sek · CTA: Köp / Lyssna
 
 ## 1. Exit-eko — Samma röst
-HOOK (text on screen): Samma röst. Ny mörker.
+HOOK (text on screen): Samma röst. Nytt mörker.
 VO/text: Simon J Berger. Du känner honom från Exit.
 VO/text: Nu läser han Vattenkrig — David Lillemägis thrillerdebut.
 VISUAL: Omslag + mörk Stureplan/Dubai-estetik

@@ -48,7 +48,7 @@ export const FOOD_FOOTPRINTS = [
   {
     id: 'brod',
     name: 'Bröd',
-    aliases: ['skiva bröd', 'brödskiva'],
+    aliases: ['skiva bröd', 'brödskiva', 'en skiva bröd'],
     liters: 40,
     unit: 'per skiva',
     note: 'En skiva vitt bröd.',
@@ -160,10 +160,26 @@ export const FOOD_FOOTPRINTS = [
   {
     id: 'mandel',
     name: 'Mandel',
-    aliases: ['almonds', 'mandlar'],
+    aliases: ['almonds', 'mandlar', 'mandeln'],
     liters: 480,
     unit: 'per 30 g',
     note: 'En näve mandlar.',
+  },
+  {
+    id: 'havremjolk',
+    name: 'Havremjölk',
+    aliases: ['havredryck', 'oat milk', 'havremjölken'],
+    liters: 48,
+    unit: 'per liter',
+    note: 'En liter havredryck — betydligt mindre än komjölk.',
+  },
+  {
+    id: 'kanelbulle',
+    name: 'Kanelbulle',
+    aliases: ['kanelbullar', 'bulle', 'cinnamon bun'],
+    liters: 180,
+    unit: 'per styck',
+    note: 'En vanlig kanelbulle.',
   },
   {
     id: 'olja',
@@ -189,7 +205,7 @@ export const FOOD_FOOTPRINTS = [
  * Kran: ungefärliga hushållstariffer (kr/liter).
  * Buteljerat: butikspris (Numbeo m.fl.), relevant där många undviker kranen.
  *
- * USA: ca 34 % anger flaskvatten som primär källa, bara ca 25 % oöverfiltrerad
+ * USA: ca 34 % anger flaskvatten som primär källa, bara ca 25 % ofiltrerad
  * kran (Vivreau/Angus Reid 2024). Numbeo: ~2,29 USD / 1,5 L ≈ 15 kr/L.
  */
 
@@ -264,16 +280,8 @@ export const COUNTRY_WATER_PRICES = [
     pricePerLiterSek: 15,
     source: 'Buteljerat',
     detail:
-      'Ca 15 kr/L i butik. Bara ~25 % dricker främst oöverfiltrerad kran — ~34 % anger flaska som huvudkälla',
+      'Ca 15 kr/L i butik. Bara ~25 % dricker främst ofiltrerad kran — ~34 % anger flaska som huvudkälla',
     type: 'bottled',
-  },
-  {
-    id: 'dubai-luxury',
-    country: 'Dubai (lyxhotell)',
-    pricePerLiterSek: 60,
-    source: 'Lyxflaska',
-    detail: 'Importerat flaskvatten där notan sällan syns',
-    type: 'luxury',
   },
 ]
 

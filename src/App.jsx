@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import './App.css'
+import AudiobookTrailer from './AudiobookTrailer'
 import {
   AUDIOBOOK_LINKS,
   CAMPAIGN,
@@ -135,7 +136,7 @@ function App() {
 
       <header className="hero">
         <div className="hero-content">
-          <p className="hero-eyebrow">Thrillerdebut · Volante</p>
+          <p className="hero-eyebrow">Sommarens thriller</p>
           <h1>Vattenkrig</h1>
           <p className="hero-tagline">
             Där sex är pengar och pengar är makt. Det som döljs under ytan är
@@ -186,7 +187,7 @@ function App() {
 
       <section className="section section-audiobook" id="ljudbok">
         <p className="section-label">Ljudbok</p>
-        <h2>Samma röst. Ny mörker.</h2>
+        <h2>Samma röst. Nytt mörker.</h2>
         <div className="audiobook-grid">
           <div className="audiobook-copy">
             <p className="audiobook-lead">
@@ -198,10 +199,10 @@ function App() {
               ))}
             </ul>
             <div className="audiobook-platforms">
-              {AUDIOBOOK_LINKS.map((link) => (
+              {AUDIOBOOK_LINKS.filter((link) => link.primary).map((link) => (
                 <a
                   key={link.name}
-                  className="btn btn-secondary"
+                  className="btn btn-secondary audiobook-platform-primary"
                   href={link.href}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -209,24 +210,22 @@ function App() {
                   {link.name}
                 </a>
               ))}
+              <div className="audiobook-platforms-secondary">
+                {AUDIOBOOK_LINKS.filter((link) => !link.primary).map((link) => (
+                  <a
+                    key={link.name}
+                    className="btn btn-secondary"
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {link.name}
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
-          <div className="audiobook-trailer">
-            <div className="trailer-visual" aria-hidden="true">
-              <span className="trailer-wave" />
-              <span className="trailer-wave" />
-              <span className="trailer-wave" />
-            </div>
-            <p className="trailer-label">Inläst av</p>
-            <p className="trailer-name">Simon J Berger</p>
-            <p className="trailer-note">
-              Känd från tv-serien Exit — nu bakom mikrofonen i Vattenkrig.
-              Begär 30–60 sek klipp från Volante för Reels och Stories.
-            </p>
-            <a href="#kop" className="btn btn-primary">
-              Hitta boken
-            </a>
-          </div>
+          <AudiobookTrailer />
         </div>
       </section>
 
